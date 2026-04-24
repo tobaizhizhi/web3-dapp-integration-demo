@@ -12,6 +12,15 @@
 
 项目现在已经可以完成一个比较完整的演示流程，不再只是单独的页面练习。
 
+## 在线演示
+
+项目已经部署到 Vercel，可以直接访问：
+
+- 首页：https://web3-dapp-integration-demo.vercel.app/
+- 合约页：https://web3-dapp-integration-demo.vercel.app/contract
+
+如果要完整演示，建议从首页进入，然后依次测试钱包连接、交易发送和合约交互。
+
 ## 项目功能
 
 - 连接和断开 MetaMask
